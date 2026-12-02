@@ -1,14 +1,26 @@
 import express from  'express';
 import  Dotenv  from "dotenv";
-// import connectdb from './config/db.js'
+import  {router} from "./routes/authroutes.js"
+import {connectdb} from './config/db.js'
+
+// for dotenv
 Dotenv.config();
+
 const PORT=process.env.PORT||8000;
 const app=express();
 
-app.get("/",(req,res)=>{
-    res.send("started")
-})
+// for json data 
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+
+// routes use
+app.use("/api/auth",router);
+
+
 app.listen(PORT,()=>{
     console.log("server started");
 })
-// connectdb();
+
+// database connection
+ connectdb();
