@@ -3,6 +3,7 @@ import bcrypt from "bcryptjs"
 
 // signup function
 export const UserSignup=async (req,res) => {
+        console.log("Signup API called");
     try{
 // destructuring 
 const {name,email,password}=req.body;

@@ -54,7 +54,7 @@ required
 className="w-full px-3 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
 />
 <input 
-email="email"
+name="email"
 placeholder="enter your email"
 
 required
@@ -62,7 +62,7 @@ onChange={handleChange}
 className="w-full px-3 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
 />
 <input 
-passsword="passsword"
+name="password"
 
 
 placeholder="enter your password"
