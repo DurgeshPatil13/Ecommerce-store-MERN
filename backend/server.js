@@ -18,7 +18,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // routes use
-app.use("/api/auth",router);
+app.use("/api/auth",router)
 
 
 app.listen(PORT,()=>{
